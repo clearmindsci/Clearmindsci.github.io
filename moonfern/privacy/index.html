@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy · Moon Fern: Merge Lights</title>
-  <meta name="description" content="Privacy Policy for Moon Fern: Merge Lights by Clear Mind Science, effective December 30, 2026.">
+  <meta name="description" content="Privacy Policy for Moon Fern: Merge Lights by Clear Mind Science, effective December 31, 2026.">
   <link rel="canonical" href="https://clearmindsci.github.io/moonfern/privacy/">
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../../css/style.css">
@@ -25,7 +25,7 @@
     <div class="wrap wide">
       <h1>Privacy Policy</h1>
       <p class="lede">Moon Fern: Merge Lights</p>
-      <p class="meta">Effective date: December 30, 2026<br>
+      <p class="meta">Effective date: December 31, 2026<br>
       Package and bundle ID: com.clearmindsci.mergegame<br>
       This policy is also published at <a href="../../privacy/">https://clearmindsci.github.io/privacy/</a>.</p>
 
@@ -45,7 +45,7 @@
         <li>We do not ask you to create an account or sign in.</li>
         <li>The game uses Google Firebase Analytics to measure use, retention, and stability, and to help us improve the game.</li>
         <li>The game uses Google Firebase Crashlytics to collect crash diagnostics. These diagnostics are not linked to your identity.</li>
-        <li>The game uses Google AdMob to show interstitial ads and optional rewarded ads.</li>
+        <li>In version 1.0.0, third-party Google AdMob advertising is disabled and no advertising ID or IDFA is collected. Optional rewarded videos in 1.0.0 are bundled Clear Mind Science videos stored inside the app with no third-party ad tracking.</li>
         <li>In-app purchases are processed by Apple or Google. We never receive your card details.</li>
         <li>We share information only with the providers named in this policy. We do not sell personal information.</li>
       </ul>
@@ -83,9 +83,9 @@
       <p>Crash diagnostics are not linked to your identity. We do not use them for advertising or tracking, and we do not sell them.</p>
       <p>Google’s privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
 
-      <h2>7. Google AdMob</h2>
-      <p>The game uses Google AdMob, through the Google Mobile Ads SDK provided by Google LLC, to show interstitial ads and optional rewarded ads.</p>
-      <p>AdMob may collect:</p>
+      <h2>7. Advertising and Google AdMob</h2>
+      <p><strong>Version 1.0.0 status:</strong> Third-party advertising via Google AdMob is disabled in version 1.0.0. The Google Mobile Ads SDK is not initialized, no third-party ads are requested or shown, no Apple App Tracking Transparency (ATT) prompt is presented, and no advertising ID (IDFA or Android Advertising ID) is collected. Optional rewarded videos in version 1.0.0 are bundled Clear Mind Science videos included inside the app with no third-party ad tracking.</p>
+      <p><strong>If Google AdMob is enabled in a future release:</strong> the game may use Google AdMob, through the Google Mobile Ads SDK provided by Google LLC, to show interstitial ads and optional rewarded ads. If enabled, AdMob may collect:</p>
       <ul>
         <li>Device identifiers, including the Android advertising ID. On Apple devices, the IDFA is collected only if you allow tracking through App Tracking Transparency</li>
         <li>Other device or app identifiers used by the ads SDK, such as an app-scoped identifier</li>
@@ -95,7 +95,7 @@
         <li>Diagnostic and performance information related to the ads SDK, such as crash or performance data</li>
       </ul>
       <p>This information is used for ad delivery, frequency capping, measurement, fraud prevention, and, where you have consented, personalized ads.</p>
-      <p>Where required, the game asks for consent through Google’s User Messaging Platform before personalized ads or related processing that needs consent. You can change your choices later with the in-game Privacy Settings option. On iOS, the game also presents Apple’s App Tracking Transparency prompt. If you do not allow tracking, the game does not use the IDFA for tracking.</p>
+      <p>Where required, the game asks for consent through Google’s User Messaging Platform before personalized ads or related processing that needs consent. You can change your choices later with the in-game Privacy Settings option. The game does not present an App Tracking Transparency prompt or collect the IDFA in version 1.0.0; if IDFA-based tracking were ever added in a future release, the game would request permission through Apple’s App Tracking Transparency prompt first.</p>
       <p>If you do not consent where consent is required, the game can still show non-personalized ads. Non-personalized ads may still use information such as IP address, device information, and ad interactions for delivery, frequency capping, measurement, and fraud prevention.</p>
       <p>You can reset or opt out of the advertising ID in your device settings. On Android, use the Ads or advertising ID controls in Settings. On iPhone and iPad, use Settings, then Privacy &amp; Security, then Tracking, and Apple’s advertising identifier controls.</p>
       <p>Purchasing Remove Ads removes interstitial ads. Rewarded ads stay optional. Remove Ads does not remove rewarded ads.</p>
@@ -156,25 +156,25 @@
             </tr>
             <tr>
               <td>Android advertising ID</td>
-              <td>Google AdMob (Google LLC). Not collected by Firebase Analytics in this game.</td>
+              <td>Not collected in version 1.0.0 (Google AdMob is disabled). If AdMob is enabled in a future release: Google AdMob (Google LLC). Not collected by Firebase Analytics.</td>
               <td>Ad delivery, frequency capping, measurement, fraud prevention, and personalized ads where consented</td>
               <td>Optional. You can reset or delete it in Android settings. Limited or non-personalized ads can still be shown without it.</td>
             </tr>
             <tr>
               <td>Apple IDFA</td>
-              <td>Google AdMob (Google LLC), only if you allow tracking through App Tracking Transparency. Not collected by Firebase Analytics in this game.</td>
+              <td>Not collected in version 1.0.0 (Google AdMob and ATT are disabled). Not collected by Firebase Analytics.</td>
               <td>Personalized ads and related measurement where allowed</td>
               <td>Optional. You can decline the tracking prompt or change Tracking in iOS settings.</td>
             </tr>
             <tr>
               <td>IP address and approximate location derived from IP</td>
-              <td>Google AdMob (Google LLC); Firebase Analytics uses IP to derive approximate country or region</td>
+              <td>Firebase Analytics uses IP to derive approximate country or region (Google AdMob is disabled in version 1.0.0)</td>
               <td>Ad delivery, fraud prevention, approximate location, analytics region</td>
               <td>Collected when the game contacts these services over the network</td>
             </tr>
             <tr>
               <td>Device information and ad interactions</td>
-              <td>Google AdMob (Google LLC)</td>
+              <td>Not collected in version 1.0.0 (Google AdMob is disabled; applies only if enabled in a future release)</td>
               <td>Ad delivery, frequency capping, measurement, fraud prevention</td>
               <td>Collected when ads are requested or shown</td>
             </tr>
@@ -197,7 +197,7 @@
       <h2>10. Sharing and sale</h2>
       <p>We share information only with these providers:</p>
       <ul>
-        <li>Google LLC, for Firebase Analytics and AdMob</li>
+        <li>Google LLC, for Firebase Analytics and Firebase Crashlytics (and Google AdMob only if enabled in a future release)</li>
         <li>Apple or Google, for in-app purchases and restore purchases</li>
       </ul>
       <p>We do not sell personal information. We may disclose information if we are required to do so by law, or to protect rights, safety, or the integrity of the game.</p>
@@ -244,7 +244,7 @@
       <ul>
         <li>Local game progress remains on the device until you uninstall the game or clear the app’s data.</li>
         <li>Firebase Analytics retains user-level and event-level data for 14 months. Uninstalling the game resets the app instance ID.</li>
-        <li>AdMob data is retained by Google according to Google’s privacy policy and advertising documentation.</li>
+        <li>Google AdMob is disabled in version 1.0.0. If enabled in a future release, AdMob data is retained by Google according to Google’s privacy policy and advertising documentation.</li>
         <li>Purchase records are retained by Apple or Google according to their policies. We keep purchase confirmation only as needed to grant or restore items and to handle related support.</li>
         <li>Emails you send us are kept as long as needed to answer you and to keep a reasonable record of the request.</li>
       </ul>
